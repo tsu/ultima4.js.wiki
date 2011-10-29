@@ -5,5 +5,5 @@
 * Texts are not stored in petscii/ascii
 
 ## Memory map
-* $0400 screen bitmap colors
-* $2000 screen bitmap, 320x200 1 bit pixels, in 8x8 blocks
+* $0400 screen bitmap colors: one byte per 8x8 block, 4 bits for foreground and 4 bits for background color
+* $2000 screen bitmap: 320x200 1 bit pixels, in 8x8 blocks
