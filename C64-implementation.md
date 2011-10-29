@@ -2,7 +2,8 @@
 
 ## Notes
 * Uses hires bitmap mode, instead of character mode
-* Texts are not stored in petscii/ascii
+* Texts are encoded in shifted/textmode PETSCII (lower and upper case characters) 
+  * "YOU HEAR" -> d9 cf d5 a0  c8 c5 c1 d2
 
 ## Definitions
 * Char-cell is a 8x8 bitmap
