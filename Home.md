@@ -1,6 +1,8 @@
 # ultima4.js
 
 * [Game bible](wiki/Game-bible)
+* [Javascript implementation](wiki/Javascript-implementation)
+* [C64 implemenation](wiki/C64-implementation)
 
 ## Kysymyksiä
 * Onko tämä wiki public vai private? Mistä sen näkee?
