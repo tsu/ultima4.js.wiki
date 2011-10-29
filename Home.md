@@ -1,6 +1,6 @@
 # ultima4.js
 
-* [Game bible](/Game-bible)
+* [Game bible](Game-bible)
 
 ## Kysymyksiä
 * Onko tämä wiki public vai private? Mistä sen näkee?
