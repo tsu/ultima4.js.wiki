@@ -2,10 +2,11 @@
 
 ## Notes
 * Uses hires bitmap mode, instead of character mode
-* Texts are encoded in modified PETSCII (Apple II hack?)
+* Texts in memory are encoded in modified PETSCII (Apple II hack?)
   * Upper case "A" c1, lower case "a" e1 
   * "YOU HEAR" -> d9 cf d5 a0  c8 c5 c1 d2
   * "Afterlife?..." -> c1 e6 f4 e5  f2 ec e9 e6  e5 bf ae ae  ae
+* Texts in disk are in uppercase ASCII
 * Raster input is not enabled. Does the game use busy loop?
 
 ## Definitions
