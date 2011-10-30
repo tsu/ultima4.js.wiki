@@ -6,6 +6,7 @@
   * Upper case "A" c1, lower case "a" e1 
   * "YOU HEAR" -> d9 cf d5 a0  c8 c5 c1 d2
   * "Afterlife?..." -> c1 e6 f4 e5  f2 ec e9 e6  e5 bf ae ae  ae
+* Raster input is not enabled. Does the game use busy loop?
 
 ## Definitions
 * Char-cell is a 8x8 bitmap
