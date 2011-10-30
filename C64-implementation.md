@@ -15,6 +15,6 @@
 ## Memory map
 * $0400 screen bitmap colors: one byte per 8x8 block, 4 bits for foreground and 4 bits for background color
 * $2000 screen bitmap: 320x200 1 bit pixels, in 8x8 blocks (char-cells)
-* $b000 tile bitmaps: top two char-cells
+* $b000 tile bitmaps: top two char-cells (256 tiles: 2*8*256 = 4096 = $1000)
 * $c000 tile bitmaps: bottom two char-cells
 * $e400 fonts for 8x8 characters
