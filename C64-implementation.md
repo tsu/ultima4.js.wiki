@@ -6,6 +6,7 @@
   * Upper case "A" c1, lower case "a" e1 
   * "YOU HEAR" -> d9 cf d5 a0  c8 c5 c1 d2
   * "Afterlife?..." -> c1 e6 f4 e5  f2 ec e9 e6  e5 bf ae ae  ae
+  * Hmm. It seems U4 uses upper half of the byte for "ascii encoding", which might be an Apple II quirk. Easy conversion might be toggle the 7th bit.
 * Texts in disk are in uppercase PETSCII/ASCII
 * Raster input is not enabled. Does the game use busy loop?
 
