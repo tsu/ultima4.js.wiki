@@ -27,8 +27,8 @@
 ## Subroutines (in world map mode)
 * START END
 * $0c72
-* $1572 $1577 Jump table with 5 "LSR A"
-* $1578 $157d Jump table with 5 "ASL A"
+* $1572 $1577 : Jump table with 5 "LSR A"
+* $1578 $157d : Jump table with 5 "ASL A"
 * $1865 
 * $ecc4 $ecd5
 * $0f90
