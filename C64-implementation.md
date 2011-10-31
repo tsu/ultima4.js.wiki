@@ -21,5 +21,5 @@
 * $c000 tile bitmaps: bottom two char-cells
 * $e000 ???: gfx related? Referenced in form of LDA $E000,Y
 * $e0c0 ???: gfx related? Rerefenced in form of LDA $E0C0,Y
-* $e1b0 ???: gfx related? Referenced in form of LDA $E1B0,X
+* $e1b0 tile bitmap colors?: Referenced in form of LDA $E1B0,X
 * $e400 fonts for 8x8 characters
