@@ -31,7 +31,7 @@
 
 ## Subroutines (in world map mode)
 * START END
-* $0c72
+* $0c72 0f55 : Long. Called often. One task is updating the tiles in viewport.
 * $0f78
 * $0f84
 * $0f90
