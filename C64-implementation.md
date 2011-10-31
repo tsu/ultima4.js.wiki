@@ -23,3 +23,12 @@
 * $e0c0 ???: gfx related? Rerefenced in form of LDA $E0C0,Y
 * $e1b0 tile bitmap colors?: Referenced in form of LDA $E1B0,X
 * $e400 fonts for 8x8 characters
+
+## Subroutines (in world map mode)
+* START END
+* $0c72
+* $1572 $1577 Jump table with 5 "LSR A"
+* $1579 $157d Jump table with 5 "ASL A"
+* $1865 
+* $ecc4 $ecd5
+* $0f90
