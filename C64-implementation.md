@@ -21,6 +21,7 @@
 * $ac00 ???: referenced in form of LDA $AC00,X
 * $ac20 ???: referenced in form of LDA $AC20,X
 * $ac40 ???: --"--
+* $ac60 ???: --"--
 * $ae80 ???: used in LDA $AC00; STA $AE80,Y; loop
 * $b000 tile bitmaps: top two char-cells (256 tiles: 2*8*256 = 4096 = $1000)
 * $c000 tile bitmaps: bottom two char-cells
@@ -31,10 +32,10 @@
 
 ## Subroutines (in world map mode)
 * START END
-* $0c72 0f55 : Long. Called often. One task is updating the tiles in viewport.
-* $0f78
-* $0f84
-* $0f90
+* $0c72 $0f55 : Long. Called often. One task is updating the tiles in viewport.
+* $0f78 $0f83 : 
+* $0f84 $0f8f :
+* $0f90 $1029 : Long. 
 * $1572 $1577 : Jump table with 5 "LSR A"
 * $1578 $157d : Jump table with 5 "ASL A"
 * $1865 
