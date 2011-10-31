@@ -17,6 +17,11 @@
 ## Memory map
 * $0400 screen bitmap colors: one byte per 8x8 block, 4 bits for foreground and 4 bits for background color
 * $2000 screen bitmap: 320x200 1 bit pixels, in 8x8 blocks (char-cells)
+* $9f49 ???: RIFO LDA $9F49,Y
+* $ac00 ???: referenced in form of LDA $AC00,X
+* $ac20 ???: referenced in form of LDA $AC20,X
+* $ac40 ???: --"--
+* $ae80 ???: used in LDA $AC00; STA $AE80,Y; loop
 * $b000 tile bitmaps: top two char-cells (256 tiles: 2*8*256 = 4096 = $1000)
 * $c000 tile bitmaps: bottom two char-cells
 * $e000 ???: gfx related? Referenced in form of LDA $E000,Y
@@ -27,8 +32,10 @@
 ## Subroutines (in world map mode)
 * START END
 * $0c72
+* $0f78
+* $0f84
+* $0f90
 * $1572 $1577 : Jump table with 5 "LSR A"
 * $1578 $157d : Jump table with 5 "ASL A"
 * $1865 
 * $ecc4 $ecd5
-* $0f90
