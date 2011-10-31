@@ -36,6 +36,14 @@
 * $0f78 $0f83 : 
 * $0f84 $0f8f :
 * $0f90 $1029 : Long. 
+* $102A $1040
+* $1041 $1052
+* $1053 $1061
+* $1426 $144e
+* $143A $144e : weird subroutine inside $1426 sub, sharing the RTS!?
+* $14A9 $14cb : 
+* $14CC $14d8
+* $15f5 $160d
 * $1572 $1577 : Jump table with 5 "LSR A"
 * $1578 $157d : Jump table with 5 "ASL A"
 * $1865 
