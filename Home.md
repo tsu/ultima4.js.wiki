@@ -7,3 +7,4 @@
 ## Links
 * VICE 2.3: http://sourceforge.net/projects/vice-emu/files/releases/binaries/macosx/vice-macosx-cocoa-i386%2Bx86_64-10.6-gcc42-2.3.dmg/download
 * Ultima 4 for PC free: http://www.gog.com/en/gamecard/ultima_4
+* 6502 reference: http://www.obelisk.demon.co.uk/6502/reference.html
