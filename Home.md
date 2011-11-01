@@ -9,3 +9,4 @@
 * Ultima 4 for PC free: http://www.gog.com/en/gamecard/ultima_4
 * [6502 reference](http://www.obelisk.demon.co.uk/6502/reference.html)
 * [C64 Programmer's Reference Guide](http://www.devili.iki.fi/Computers/Commodore/C64/Programmers_Reference/page_iii.html)
+* [1541 User's Guide](http://www.zimmers.net/anonftp/pub/cbm/manuals/drives/1541-manual.txt.gz)
