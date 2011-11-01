@@ -3,4 +3,4 @@ This document describes the Ultima IV game in high level concepts, without any i
 
 ## Notes
 * Viewport (into game world) is 11x11 tiles. 
-* PC is rendered in the center of viewport (expect in battle mode)
+* PC is rendered in the center of viewport (except in battle mode)
