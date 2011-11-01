@@ -44,7 +44,7 @@
 * $14A9 $14cb : 
 * $14CC $14d8
 * $15f5 $160d
-* $1572 $1577 : Jump table with 5 "LSR A"
-* $1578 $157d : Jump table with 5 "ASL A"
+* $1572 $1577 : Jump table with 5 "LSR A". C: >>
+* $1578 $157d : Jump table with 5 "ASL A". C: <<
 * $1865 
 * $ecc4 $ecd5
