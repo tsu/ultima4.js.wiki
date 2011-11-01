@@ -35,7 +35,7 @@
 
 ## Subroutines (in world map mode)
 * START END
-* $0c72 $0f55 : Long. Called often. One task is updating the tiles in viewport.
+* $0c72 $0f55 : Long. Called often. One task is updating the tiles in viewport. Update screen?
 * $0f78 $0f83 : 
 * $0f84 $0f8f :
 * $0f90 $1029 : Long. 
