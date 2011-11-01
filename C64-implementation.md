@@ -24,7 +24,7 @@
 * $ac40 ???: --"--
 * $ac60 ???: --"--
 * $ae00 tiles in viewport. 121 tiles (< $80 (128)). Used in $0c72 while drawing tiles
-* $ae80 ???: used in LDA $AC00; STA $AE80,Y; loop
+* $ae80 ???: used in LDA $AC00; STA $AE80,Y; loop. Copy of data from $ae00?
 * $b000 tile bitmaps: top two char-cells (256 tiles: 2*8*256 = 4096 = $1000)
 * $c000 tile bitmaps: bottom two char-cells
 * $e000 ???: gfx related? Referenced in form of LDA $E000,Y
