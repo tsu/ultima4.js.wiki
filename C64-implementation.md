@@ -23,7 +23,7 @@
 * $ac20 ???: referenced in form of LDA $AC20,X
 * $ac40 ???: --"--
 * $ac60 ???: --"--
-* $ae00 tiles in viewport?: used in $0c72 while drawing tiles
+* $ae00 tiles in viewport. 121 tiles (< $80 (128)). Used in $0c72 while drawing tiles
 * $ae80 ???: used in LDA $AC00; STA $AE80,Y; loop
 * $b000 tile bitmaps: top two char-cells (256 tiles: 2*8*256 = 4096 = $1000)
 * $c000 tile bitmaps: bottom two char-cells
@@ -52,3 +52,14 @@
 * $1578 $157d : Jump table with 5 "ASL A". C: <<
 * $1865 
 * $ecc4 $ecd5
+
+## Tiles
+* $01 sea (next to land)
+* $04 plain ground
+* $05 forest
+* $0a town
+* $0d Lord British castle, left
+* $0e Lord British castle, center
+* $0f Lord British castle, right
+* $1f Player icon (shield & sword)
+
