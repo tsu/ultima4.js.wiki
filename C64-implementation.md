@@ -8,7 +8,7 @@
   * "Afterlife?..." -> c1 e6 f4 e5  f2 ec e9 e6  e5 bf ae ae  ae
   * Hmm. It seems U4 uses upper half of the byte for "ascii encoding", which might be an Apple II quirk. Easy conversion might be toggling the 7th bit.
 * Texts in disk are in uppercase PETSCII/ASCII
-* Raster input is not enabled. Does the game use busy loop?
+* Raster interrupt is not enabled. Does the game use busy loop?
 
 ## Definitions
 * Char-cell is a 8x8 bitmap
