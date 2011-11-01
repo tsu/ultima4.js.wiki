@@ -32,7 +32,7 @@
 * $0EAE ???: modified code variable in $0c72, lower byte (79) in LDY $AE79. Current tile number while drawing?
 * $e1b0 tile bitmap colors?: Referenced in form of LDA $E1B0,X
 * $e400 - $e7ff: fonts for 8x8 characters. 1kb, 128 chars. Last 4 are the spinning cursor
-* $e800 - $ebff: world map buffer? 1kb: 1024 tiles in 32x32 matrix?
+* $e800 - $ebff: world map buffer? 1kb: 1024 tiles in 32x32, 16x64, 2 16x32 matrix?
 * $ec00 -> : code
 
 ## Subroutines (in world map mode)
