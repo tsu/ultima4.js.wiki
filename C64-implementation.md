@@ -41,6 +41,7 @@
 * $1053 $1061
 * $1426 $144e
 * $143A $144e : weird subroutine inside $1426 sub, sharing the RTS!?
+* $148B $14a8 : 
 * $14A9 $14cb : 
 * $14CC $14d8
 * $15f5 $160d
