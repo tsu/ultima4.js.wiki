@@ -13,6 +13,7 @@
 ## Definitions
 * Char-cell is a 8x8 bitmap
 * Tile is a 2x2 matrix of char-cells
+* Viewport is 11x11 tiles, 121 in total
 
 ## Memory map
 * $0400 screen bitmap colors: one byte per 8x8 block, 4 bits for foreground and 4 bits for background color
