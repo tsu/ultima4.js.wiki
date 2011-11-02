@@ -56,6 +56,15 @@
 * $1865 
 * $ecc4 $ecd5
 
+## Kernal routines called from (JSR)
+* CHKIN  $FFC6 : a543 a631
+* CHKOUT $FFC9 : a559 a56f a5bf
+* CHRIN	 $FFCF : a548 a634 a63e a644
+* CHROUT $FFD2 : a560 a57b a5b0 a5cb
+* CLOSE	 $FFC3 : a66b a670
+* CLRCHN $FFCC : a550 a566 a58e a5d2 a64b
+* OPEN	 $FFC0 : a5f4 a616
+
 ## Tiles
 * $01 sea (next to land)
 * $04 plain ground
