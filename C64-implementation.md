@@ -67,6 +67,7 @@
 * OPEN	 $FFC0 : a5f4 a616
 * SETLFS $FFBA : a5f1 a613
 * SETNAM $FFBD : a5e5 a607
+* READST $FFB7 : a5f7 a619
 
 
 ## Tiles
