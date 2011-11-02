@@ -62,6 +62,7 @@
 * $a100 $a125 : Some kind of init/setup routine, bunch of JMPs
 * $ec89 $ecd5 : Seems important. Preserves registers. Handles timer interrupt ($dc0d bit #0)
 * $ecc4 $ecd5
+* $ee66 $f04c : Huge one. Must be one of main routines...
 
 ## Kernal routines called from (JSR)
 * CHKIN  $FFC6 : a543 a631
