@@ -79,4 +79,4 @@
 * $0e Lord British castle, center
 * $0f Lord British castle, right
 * $1f Player icon (shield & sword)
-
+* $c7 Skeleton
