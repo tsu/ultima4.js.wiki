@@ -65,6 +65,7 @@
 * CLOSE	 $FFC3 : a66b a670
 * CLRCHN $FFCC : a550 a566 a58e a5d2 a64b
 * OPEN	 $FFC0 : a5f4 a616
+* SETLFS $FFBA : a5f1 a613
 * SETNAM $FFBD : a5e5 a607
 
 
