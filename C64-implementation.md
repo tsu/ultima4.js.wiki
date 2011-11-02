@@ -60,6 +60,7 @@
 * $1578 $157d : Jump table with 5 "ASL A". C: <<
 * $1865 
 * $a100 $a125 : Some kind of init/setup routine, bunch of JMPs
+* $ec89 $ecd5 : Seems important. Preserves registers. Handles timer interrupt ($dc0d bit #0)
 * $ecc4 $ecd5
 
 ## Kernal routines called from (JSR)
