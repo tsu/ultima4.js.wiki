@@ -59,6 +59,7 @@
 * $1572 $1577 : Jump table with 5 "LSR A". C: >>
 * $1578 $157d : Jump table with 5 "ASL A". C: <<
 * $1865 
+* $a100 $a125 : Some kind of init/setup routine, bunch of JMPs
 * $ecc4 $ecd5
 
 ## Kernal routines called from (JSR)
