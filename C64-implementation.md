@@ -32,9 +32,9 @@
 * $c000 tile bitmaps: bottom two char-cells
 * $e000 ???: gfx related? Referenced in form of LDA $E000,Y
 * $e0c0 ???: gfx related? Rerefenced in form of LDA $E0C0,Y
-* $e1b0 tile bitmap colors?: Referenced in form of LDA $E1B0,X
+* $e1b0 tile bitmap colors: Referenced in form of LDA $E1B0,X
 * $e400 - $e7ff: fonts for 8x8 characters. 1kb, 128 chars. Last 4 are the spinning cursor
-* $e800 - $ebff: world map buffer? 1kb: 1024 tiles in 4 16x16 blocks: TL, TR, BL, BR
+* $e800 - $ebff: world map buffer. 1kb: 1024 tiles in 4 16x16 blocks: TL, TR, BL, BR
 * $ec00 -> : code
 
 ## Subroutines (in world map mode)
