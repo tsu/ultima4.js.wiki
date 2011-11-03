@@ -68,6 +68,7 @@
 | $1865 | |
 | $a100 | $a125 | Some kind of init/setup routine, bunch of JMPs
 | $A52F | $a553 | **Read block** from disk to ($0e) |
+| $A56D | $a594 | Guess: setup something before block read? |
 | $a601 | $a623 | Accessing disk. two bytes of data after RTS |
 | $A65D | $a668 | Branched from $a601-routine |
 | $A669 | $a673 | |
