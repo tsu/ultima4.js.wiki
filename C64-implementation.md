@@ -39,9 +39,11 @@
 * $ec82 - $ec83 : Timer value for timer A. Value 0x63e7 = 25575, which is 40.00 Hz (PAL) or 38.51 Hz (NTSC)
 
 ## Subroutines (in world map mode)
-* START END
-* $0928 $0939 : copy blocks in map buffer: to left?
-* $093A $094B : copy blocks in map buffer: to right?
+|START | END | Description |
+|---|---|---|
+| $0928 | $0939 | copy blocks in map buffer: to left? |
+| $093A | $094B | copy blocks in map buffer: to right? |
+
 * $094C $095D : copy blocks in map buffer: to up?
 * $095E $096F : copy blocks in map buffer: to down?
 * $0c72 $0f55 : Long. Called often. One task is updating the tiles in viewport. Update screen?
