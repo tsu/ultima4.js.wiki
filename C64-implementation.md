@@ -16,27 +16,29 @@
 * Viewport is 11x11 tiles, 121 in total
 
 ## Memory map
-* $0400 screen bitmap colors: one byte per 8x8 block, 4 bits for foreground and 4 bits for background color
-* $0EAE ???: modified code variable in $0c72, lower byte (79) in LDY $AE79. Current tile number while drawing?
-* $2000 screen bitmap: 320x200 1 bit pixels, in 8x8 blocks (char-cells)
-* $9f49 ???: RIFO LDA $9F49,Y. Data for subroutine, right after RTS?
-* $A000 - $BFFF: BASIC ROM? Basic ROM seems to be enabled sometimes (bottom 3 bits at $01)?
-* $ac00 ???: referenced in form of LDA $AC00,X
-* $ac20 ???: referenced in form of LDA $AC20,X
-* $ac40 ???: --"--
-* $ac60 ???: --"--
-* $ae00 tiles in viewport. 121 tiles (< $80 (128)). Used in $0c72 while drawing tiles
-* $ae80 ???: used in LDA $AC00; STA $AE80,Y; loop. Copy of data from $ae00?
-* $af00 input string buffer
-* $b000 tile bitmaps: top two char-cells (256 tiles: 2*8*256 = 4096 = $1000)
-* $c000 tile bitmaps: bottom two char-cells
-* $e000 ???: gfx related? Referenced in form of LDA $E000,Y
-* $e0c0 ???: gfx related? Rerefenced in form of LDA $E0C0,Y
-* $e1b0 tile bitmap colors: Referenced in form of LDA $E1B0,X
-* $e400 - $e7ff: fonts for 8x8 characters. 1kb, 128 chars. Last 4 are the spinning cursor
-* $e800 - $ebff: world map buffer. 1kb: 1024 tiles in 4 16x16 blocks: TL, TR, BL, BR
-* $ec00 -> : code
-* $ec82 - $ec83 : Timer value for timer A. Value 0x63e7 = 25575, which is 40.00 Hz (PAL) or 38.51 Hz (NTSC)
+| **Address** | **Description** | **Notes** |
+|---|---|---|
+| $0400 | screen bitmap colors | one byte per 8x8 block, 4 bits for foreground and 4 bits for background color |
+| $0EAE | ??? | modified code variable in $0c72, lower byte (79) in LDY $AE79. Current tile number while drawing? |
+| $2000 | screen bitmap | 320x200 1 bit pixels, in 8x8 blocks (char-cells) |
+| $9f49 | ??? | RIFO LDA $9F49,Y. Data for subroutine, right after RTS? |
+| $A000 - $BFFF | BASIC ROM | Basic ROM seems to be enabled sometimes (bottom 3 bits at $01)?|
+| $ac00 | ??? | referenced in form of LDA $AC00,X |
+| $ac20 | ??? | referenced in form of LDA $AC20,X |
+| $ac40 | ??? | --"-- |
+| $ac60 | ??? | --"-- |
+| $ae00 | tiles in viewport | 121 tiles (< $80 (128)). Used in $0c72 while drawing tiles |
+| $ae80 | ??? | used in LDA $AC00; STA $AE80,Y; loop. Copy of data from $ae00? |
+| $af00 | input string buffer | |
+| $b000 | tile bitmaps | top two char-cells (256 tiles: 2*8*256 = 4096 = $1000) |
+| $c000 | tile bitmaps | bottom two char-cells |
+| $e000 | ??? | gfx related? Referenced in form of LDA $E000,Y |
+| $e0c0 | ??? | gfx related? Rerefenced in form of LDA $E0C0,Y |
+| $e1b0 | tile bitmap colors | Referenced in form of LDA $E1B0,X |
+| $e400 - $e7ff | font | 8x8 bit characters. 1kb, 128 chars. Last 4 are the spinning cursor |
+| $e800 - $ebff | world map buffer | 1kb: 1024 tiles in 4 16x16 blocks: TL, TR, BL, BR |
+| $ec00 -> | code | |
+| $ec82 - $ec83 | Timer value | for timer A , value 0x63e7 = 25575, which is 40.00 Hz (PAL) or 38.51 Hz (NTSC) |
 
 ## Subroutines (in world map mode)
 | **Start** | **End** | **Description** |
