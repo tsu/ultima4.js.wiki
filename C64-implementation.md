@@ -23,6 +23,9 @@
 | $2000 | screen bitmap | 320x200 1 bit pixels, in 8x8 blocks (char-cells) |
 | $9f49 | ??? | RIFO LDA $9F49,Y. Data for subroutine, right after RTS? |
 | $A000 - | ??? | Guess: some core basic data, game state? |
+| $a000 | |
+| $a001 | |
+| $a002 - $a003 | pointer to map block buffer, eg. e900? |
 | $ac00 | ??? | referenced in form of LDA $AC00,X |
 | $ac20 | ??? | referenced in form of LDA $AC20,X |
 | $ac40 | ??? | --"-- |
