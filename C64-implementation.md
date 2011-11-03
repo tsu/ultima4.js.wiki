@@ -36,6 +36,7 @@
 * $e400 - $e7ff: fonts for 8x8 characters. 1kb, 128 chars. Last 4 are the spinning cursor
 * $e800 - $ebff: world map buffer. 1kb: 1024 tiles in 4 16x16 blocks: TL, TR, BL, BR
 * $ec00 -> : code
+* $ec82 - $ec83 : Timer value for timer A. Value 0x63e7 = 25575 = 39.1 Hz
 
 ## Subroutines (in world map mode)
 * START END
@@ -60,9 +61,10 @@
 * $1578 $157d : Jump table with 5 "ASL A". C: <<
 * $1865 
 * $a100 $a125 : Some kind of init/setup routine, bunch of JMPs
-* $ec89 $ecd5 : Seems important. Preserves registers. Handles timer interrupt ($dc0d bit #0)
-* $ecc4 $ecd5
+* $ec89 $ecc3 : Seems important. Preserves registers. Handles timer interrupt ($dc0d bit #0). Ends with JMP($ecc2). No RTS
+* $ecc4 $ecd5 :
 * $ee66 $f04c : Huge one. Must be one of main routines...
+
 
 ## Kernal routines called from (JSR)
 * CHKIN  $FFC6 : a543 a631
