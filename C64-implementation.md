@@ -68,25 +68,29 @@
 
 
 ## Kernal routines called from (JSR)
-* CHKIN  $FFC6 : a543 a631
-* CHKOUT $FFC9 : a559 a56f a5bf
-* CHRIN	 $FFCF : a548 a634 a63e a644
-* CHROUT $FFD2 : a560 a57b a5b0 a5cb
-* CLOSE	 $FFC3 : a66b a670
-* CLRCHN $FFCC : a550 a566 a58e a5d2 a64b
-* OPEN	 $FFC0 : a5f4 a616
-* SETLFS $FFBA : a5f1 a613
-* SETNAM $FFBD : a5e5 a607
-* READST $FFB7 : a5f7 a619
+| **Name** | **Address** | **Called from** |
+|---|---|---|
+| CHKIN  | $FFC6 | a543 a631 |
+| CHKOUT | $FFC9 | a559 a56f a5bf |
+| CHRIN	 | $FFCF | a548 a634 a63e a644 |
+| CHROUT | $FFD2 | a560 a57b a5b0 a5cb |
+| CLOSE	 | $FFC3 | a66b a670 |
+| CLRCHN | $FFCC | a550 a566 a58e a5d2 a64b |
+| OPEN	 | $FFC0 | a5f4 a616 |
+| SETLFS | $FFBA | a5f1 a613 |
+| SETNAM | $FFBD | a5e5 a607 |
+| READST | $FFB7 | a5f7 a619 |
 
 
 ## Tiles
-* $01 sea (next to land)
-* $04 plain ground
-* $05 forest
-* $0a town
-* $0d Lord British castle, left
-* $0e Lord British castle, center
-* $0f Lord British castle, right
-* $1f Player icon (shield & sword)
-* $c7 Skeleton
+| **Id** | **Description** |
+|---|---|
+| $01 | sea (next to land) |
+| $04 | plain ground |
+| $05 | forest |
+| $0a | town |
+| $0d | Lord British castle, left |
+| $0e | Lord British castle, center |
+| $0f | Lord British castle, right |
+| $1f | Player icon (shield & sword) |
+| $c7 | Skeleton |
