@@ -39,7 +39,7 @@
 * $ec82 - $ec83 : Timer value for timer A. Value 0x63e7 = 25575, which is 40.00 Hz (PAL) or 38.51 Hz (NTSC)
 
 ## Subroutines (in world map mode)
-| **START** | **END** | **Description** |
+| **Start** | **End** | **Description** |
 |---|---|---|
 | $0928 | $0939 | copy blocks in map buffer: to left? |
 | $093A | $094B | copy blocks in map buffer: to right? |
