@@ -68,6 +68,7 @@
 | $A65D | $a668 | Branched from $a601-routine |
 | $A669 | $a673 | |
 | $A674 | $a68e | |
+| $A696 | | IRQ handler (as pointer value at $FFFE) |
 | $ec89 | $ecc3 | Seems important. Preserves registers. Handles timer interrupt ($dc0d bit #0). Ends with JMP($ecc2). No RTS |
 | $ecc4 | $ecd5 | |
 | $ee66 | $f04c | Huge one. Must be one of main routines... |
