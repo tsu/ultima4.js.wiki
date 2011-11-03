@@ -36,7 +36,7 @@
 * $e400 - $e7ff: fonts for 8x8 characters. 1kb, 128 chars. Last 4 are the spinning cursor
 * $e800 - $ebff: world map buffer. 1kb: 1024 tiles in 4 16x16 blocks: TL, TR, BL, BR
 * $ec00 -> : code
-* $ec82 - $ec83 : Timer value for timer A. Value 0x63e7 = 25575 = 39.1 Hz
+* $ec82 - $ec83 : Timer value for timer A. Value 0x63e7 = 25575, which is 40.00 Hz (PAL) or 38.51 Hz (NTSC)
 
 ## Subroutines (in world map mode)
 * START END
