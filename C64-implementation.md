@@ -94,6 +94,8 @@
 | SETNAM | $FFBD | a5e5 a607 |
 | READST | $FFB7 | a5f7 a619 |
 | SETMSG | $FF90 | a467 |
+| CHROUT | $FFD2 | a560 a57b a5b0 a5cb e10c f135 f5c9 f726 f759 |
+
 
 
 ## Tiles
