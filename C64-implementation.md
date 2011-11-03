@@ -92,6 +92,7 @@
 | SETLFS | $FFBA | a5f1 a613 |
 | SETNAM | $FFBD | a5e5 a607 |
 | READST | $FFB7 | a5f7 a619 |
+| SETMSG | $FF90 | a467 |
 
 
 ## Tiles
