@@ -43,29 +43,28 @@
 |---|---|---|
 | $0928 | $0939 | copy blocks in map buffer: to left? |
 | $093A | $094B | copy blocks in map buffer: to right? |
-
-* $094C $095D : copy blocks in map buffer: to up?
-* $095E $096F : copy blocks in map buffer: to down?
-* $0c72 $0f55 : Long. Called often. One task is updating the tiles in viewport. Update screen?
-* $0f78 $0f83 : 
-* $0f84 $0f8f :
-* $0f90 $1029 : Long. 
-* $102A $1040
-* $1041 $1052
-* $1053 $1061
-* $1426 $144e
-* $143A $144e : weird subroutine inside $1426 sub, sharing the RTS!?
-* $148B $14a8 : 
-* $14A9 $14cb : 
-* $14CC $14d8
-* $15f5 $160d
-* $1572 $1577 : Jump table with 5 "LSR A". C: >>
-* $1578 $157d : Jump table with 5 "ASL A". C: <<
-* $1865 
-* $a100 $a125 : Some kind of init/setup routine, bunch of JMPs
-* $ec89 $ecc3 : Seems important. Preserves registers. Handles timer interrupt ($dc0d bit #0). Ends with JMP($ecc2). No RTS
-* $ecc4 $ecd5 :
-* $ee66 $f04c : Huge one. Must be one of main routines...
+| $094C | $095D | copy blocks in map buffer: to up? |
+| $095E | $096F | copy blocks in map buffer: to down? |
+| $0c72 | $0f55 | Long. Called often. One task is updating the tiles in viewport. Update screen? |
+| $0f78 | $0f83 | |
+| $0f84 | $0f8f | |
+| $0f90 | $1029 | Long. |
+| $102A | $1040 | |
+| $1041 | $1052 | |
+| $1053 | $1061 | |
+| $1426 | $144e | |
+| $143A | $144e | weird subroutine inside $1426 sub, sharing the RTS!? |
+| $148B | $14a8 | |
+| $14A9 | $14cb | |
+| $14CC | $14d8 | |
+| $15f5 | $160d | |
+| $1572 | $1577 | Jump table with 5 "LSR A". C: >> |
+| $1578 | $157d | Jump table with 5 "ASL A". C: << |
+| $1865 | |
+| $a100 | $a125 | Some kind of init/setup routine, bunch of JMPs
+| $ec89 | $ecc3 | Seems important. Preserves registers. Handles timer interrupt ($dc0d bit #0). Ends with JMP($ecc2). No RTS |
+| $ecc4 | $ecd5 | |
+| $ee66 | $f04c | Huge one. Must be one of main routines... |
 
 
 ## Kernal routines called from (JSR)
