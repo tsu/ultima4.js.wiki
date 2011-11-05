@@ -8,7 +8,7 @@ this is a [link](#foo)
 ## Disassembly
 
 One line:
-`LDA [#$60](test)`
+`LDA #$60`
 
 Code block:
 
