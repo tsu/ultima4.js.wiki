@@ -57,8 +57,8 @@
 | $102A | $1040 | |
 | $1041 | $1052 | |
 | $1053 | $1061 | |
-| $1426 | $144e | |
-| $143A | $144e | weird subroutine inside $1426 sub, sharing the RTS!? |
+| <a name="code_1426"/>$1426 | $144e | |
+| $143A | $144e | weird subroutine inside [$1426](#code_1426) sub, sharing the RTS!? |
 | $148B | $14a8 | |
 | $14A9 | $14cb | |
 | $14CC | $14d8 | |
@@ -94,7 +94,7 @@
 | SETNAM | $FFBD | a5e5 a607 |
 | READST | $FFB7 | a5f7 a619 |
 | SETMSG | $FF90 | a467 |
-| CHROUT | $FFD2 | a560 a57b a5b0 a5cb e10c f135 f5c9 f726 f759 |
+| [CHROUT](http://www.devili.iki.fi/Computers/Commodore/C64/Programmers_Reference/Chapter_5/page_278.html) | $FFD2 | a560 a57b a5b0 a5cb e10c f135 f5c9 f726 f759 |
 
 
 
