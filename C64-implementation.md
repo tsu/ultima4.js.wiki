@@ -26,6 +26,8 @@
 | $a000 | |
 | $a001 | |
 | $a002 - $a003 | pointer to map block buffer, eg. e900? |
+| $a512 | Sector number | Sector number in disk access ($a52f) |
+| $a513 | Track number | Track number in disk access ($a52f)  |
 | $ac00 | ??? | referenced in form of LDA $AC00,X |
 | $ac20 | ??? | referenced in form of LDA $AC20,X |
 | $ac40 | ??? | --"-- |
@@ -67,7 +69,7 @@
 | $1578 | $157d | Jump table with 5 "ASL A". C: << |
 | $1865 | |
 | $a100 | $a125 | Some kind of init/setup routine, bunch of JMPs
-| [$A52F](code-a52f) | $a553 | **Read block** from disk to ($0e) |
+| [$A52F](code-a52f) | $a553 | **Read/write block** from track ($a513), sector ($a512) disk to ($0e) |
 | $A56D | $a594 | Guess: setup something before block read? |
 | $a601 | $a623 | Accessing disk. two bytes of data after RTS |
 | $A65D | $a668 | Branched from $a601-routine |
