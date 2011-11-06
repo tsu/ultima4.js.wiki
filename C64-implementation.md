@@ -26,6 +26,7 @@
 | $a000 | |
 | $a001 | |
 | $a002 - $a003 | pointer to map block buffer, eg. e900? |
+| $a004 - $a005 | data related to disk access? |
 | $a4e4 - $a507 | Sectors per track | Array: [1]=21, [18]=19, etc |
 | $a512 | Sector number | Sector number in disk access ($a52f) |
 | $a513 | Track number | Track number in disk access ($a52f)  |
