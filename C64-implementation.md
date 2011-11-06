@@ -107,6 +107,7 @@
 | **Id** | **Description** |
 |---|---|
 | $01 | sea (next to land) |
+| $02 | deep or shallow sea? |
 | $04 | plain ground |
 | $05 | forest |
 | $06 | hills |
