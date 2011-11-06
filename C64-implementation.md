@@ -26,7 +26,7 @@
 | $a000 | |
 | $a001 | |
 | $a002 - $a003 | pointer to map block buffer, eg. e900? |
-| $a4e4 - $a507 | Table: Sectors per track [1]=21, [18]=19, etc |
+| $a4e4 - $a507 | Sectors per track | Array: [1]=21, [18]=19, etc |
 | $a512 | Sector number | Sector number in disk access ($a52f) |
 | $a513 | Track number | Track number in disk access ($a52f)  |
 | $ac00 | ??? | referenced in form of LDA $AC00,X |
