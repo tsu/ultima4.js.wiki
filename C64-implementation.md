@@ -132,7 +132,8 @@
 |---|---|---|
 | $00 | ??? | Unused? |
 | $01 -> | Dialog texts? | |
-| $101 -> | Town maps?  | |
+| $101 -> | Town maps? | |
+| | |
 
 ### Britannia (disk C)
 
