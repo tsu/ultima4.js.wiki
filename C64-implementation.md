@@ -14,6 +14,7 @@
 * Char-cell is a 8x8 bitmap
 * Tile is a 2x2 matrix of char-cells
 * Viewport is 11x11 tiles, 121 in total
+* Map block is 16x16 tiles
 
 ## Memory map
 | **Address** | **Description** | **Notes** |
@@ -120,3 +121,11 @@
 | $1f | Player icon (shield & sword) |
 | $c7 | Skeleton |
 | $7e | not visible (black) |
+
+## Disk images
+
+### Britannia disk (C)
+
+| **Block** | **Description** | **Notes** |
+|---|---|---|
+| $00 - $ff | World map | 16x16 matrix of map blocks (16x16 tiles). Order left->right, top->down |
