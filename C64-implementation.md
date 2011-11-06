@@ -117,3 +117,4 @@
 | $0f | Lord British castle, right |
 | $1f | Player icon (shield & sword) |
 | $c7 | Skeleton |
+| $7e | not visible (black) |
