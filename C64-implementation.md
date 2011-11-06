@@ -129,4 +129,4 @@
 | **Block** | **Description** | **Notes** |
 |---|---|---|
 | $00 | ??? | Unused? |
-| $01 - $100 | World map | 16x16 matrix of map blocks (16x16 tiles). Order left->right, top->down. Block 102 ($66) is the stariting location, with Lord British castle |
+| $01 - $100 | World map | 16x16 matrix of map blocks (16x16 tiles). Order left->right, top->down. Map block 101 ($65) is the stariting location, with Lord British castle |
