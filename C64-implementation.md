@@ -124,7 +124,7 @@
 
 ## Disk images
 
-### Program (disk A)
+### Game (disk A)
 
 ### Towne (disk B)
 | **Block** | **Description** | **Notes** |
@@ -140,4 +140,4 @@
 | $00 | ??? | Unused? |
 | $01 - $100 | World map | 16x16 matrix of map blocks (16x16 tiles). Order left->right, top->down. Map block 101 ($65) is the stariting location, with Lord British castle |
 
-### ??? (disk D)
+### Dungeon (disk D)
