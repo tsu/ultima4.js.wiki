@@ -109,6 +109,8 @@
 | $01 | sea (next to land) |
 | $04 | plain ground |
 | $05 | forest |
+| $06 | hills |
+| $07 | mountains |
 | $0a | town |
 | $0d | Lord British castle, left |
 | $0e | Lord British castle, center |
