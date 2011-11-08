@@ -4,9 +4,9 @@ asdfasd fasd <a name="foo"/> fasd fasd fasd fasd fasdf
 
 ## Image
 
-Tile with md: ![tile-5](img/tile-5.png)
+Tile with md: ![tile-5](img/tile-05.png)
 
-Tile with html: <img src="img/tile-5.png" width="32" height="32"/>
+Tile with html: <img src="img/tile-05.png" width="32" height="32"/>
 
 ## h2 heading
 this is a [link](#foo)
