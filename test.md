@@ -39,3 +39,16 @@ Code block:
 >     .A534   69 B0      ADC #$B0
 >     .A536   8D B5 A5   STA $A5B5
 >     .A539   68         PLA 
+
+
+<img src="img/tile-00.png" width="32" height="32"/><img src="img/tile-01.png" width="32" height="32"/><img src="img/tile-02.png" width="32" height="32"/><img src="img/tile-03.png" width="32" height="32"/>
+<img src="img/tile-04.png" width="32" height="32"/><img src="img/tile-05.png" width="32" height="32"/><img src="img/tile-06.png" width="32" height="32"/><img src="img/tile-07.png" width="32" height="32"/>
+<img src="img/tile-08.png" width="32" height="32"/><img src="img/tile-09.png" width="32" height="32"/><img src="img/tile-0A.png" width="32" height="32"/><img src="img/tile-0B.png" width="32" height="32"/>
+<img src="img/tile-0C.png" width="32" height="32"/><img src="img/tile-0D.png" width="32" height="32"/><img src="img/tile-0E.png" width="32" height="32"/><img src="img/tile-0F.png" width="32" height="32"/>
+
+| 0 | 1 | 2 | 3 |
+|---|---|---|---|
+|<img src="img/tile-00.png" width="32" height="32"/>|<img src="img/tile-01.png" width="32" height="32"/>|<img src="img/tile-02.png" width="32" height="32"/>|<img src="img/tile-03.png" width="32" height="32"/>|
+|<img src="img/tile-04.png" width="32" height="32"/>|<img src="img/tile-05.png" width="32" height="32"/>|<img src="img/tile-06.png" width="32" height="32"/>|<img src="img/tile-07.png" width="32" height="32"/>|
+|<img src="img/tile-08.png" width="32" height="32"/>|<img src="img/tile-09.png" width="32" height="32"/>|<img src="img/tile-0A.png" width="32" height="32"/>|<img src="img/tile-0B.png" width="32" height="32"/>|
+|<img src="img/tile-0C.png" width="32" height="32"/>|<img src="img/tile-0D.png" width="32" height="32"/>|<img src="img/tile-0E.png" width="32" height="32"/>|<img src="img/tile-0F.png" width="32" height="32"/>|
