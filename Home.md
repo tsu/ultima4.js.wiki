@@ -3,6 +3,7 @@
 * [Game bible](wiki/Game-bible)
 * [Javascript implementation](wiki/Javascript-implementation)
 * [C64 implementation](wiki/C64-implementation)
+* [Map tiles](wiki/MapTiles)
 
 ## Links
 * VICE 2.3: http://sourceforge.net/projects/vice-emu/files/releases/binaries/macosx/vice-macosx-cocoa-i386%2Bx86_64-10.6-gcc42-2.3.dmg/download
