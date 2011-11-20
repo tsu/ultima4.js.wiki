@@ -150,6 +150,7 @@
 |---|---|---|---|
 | $f7 - $fa | 4 | Font | 8x8 char bitmaps. In PETSCII/ASCII order, 127 chars |
 | $167 - $186 | 32 | World map tiles | World map tiles |
+| | |
 
 ### Towne (disk B)
 
