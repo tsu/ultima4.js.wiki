@@ -44,7 +44,7 @@
 | $aa18 - $aa19 | Player 1 HP | hit points in BCD |
 | $aa1a - $aa1b | Player 1 HM ? | in BCD |
 | $aa1c - $aa1d | Player 1 EX | in BCD |
-| $aa1e | Player 1 weapon? | |
+| $aa1e | Player 1 weapon | 0=hands, 1=staff |
 | $aa1f | Player 1 armour | 0=skin, 1=cloth |
 | $ab10 - $ab11 | Party food | in BCD |
 | $ab12 | Party food decimals | hundredths of food 99..00. Decrements by one every turn |
