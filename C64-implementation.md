@@ -36,6 +36,9 @@
 | $a512 | Sector number | Sector number in disk access ($a52f) |
 | $a513 | Track number | Track number in disk access ($a52f)  |
 | $aa00 - $aa0f | Player 1 name | Player 1 name, max 15 chars + $00 |
+| $aa10 | Player 1 attr? | $7b=female, $5c=male. + something else? |
+| $aa11 | ??? | |
+| $aa12 | ??? | |
 | $aa13 | Player 1 STR | in BCD |
 | $aa14 | Player 1 DEX | in BCD |
 | $aa15 | Player 1 INT | in BCD |
