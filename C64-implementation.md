@@ -40,9 +40,11 @@
 | $aa14 | Player 1 DEX | in BCD |
 | $aa15 | Player 1 INT | in BCD |
 | $aa16 | Player 1 MP | magic points in BCD |
+| $aa17 | Player 1 LV ? | |
 | $aa18 - $aa19 | Player 1 HP ? | in BCD |
 | $aa1a - $aa1b | Player 1 HM ? | in BCD |
-| $aa1c - $aa1d | Player 1 EX? | in BCD |
+| $aa1c - $aa1d | Player 1 EX | in BCD |
+| $ab10 - $ab11 | Food | in BCD |
 | $ac00 | ??? | referenced in form of LDA $AC00,X |
 | $ac20 | ??? | referenced in form of LDA $AC20,X |
 | $ac40 | ??? | --"-- |
