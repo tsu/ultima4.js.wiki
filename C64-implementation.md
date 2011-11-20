@@ -37,7 +37,7 @@
 | $a513 | Track number | Track number in disk access ($a52f)  |
 | $aa00 - $aa0f | Player 1 name | Player 1 name, max 15 chars + $00 |
 | $aa10 | Player 1 attr? | $7b=female, $5c=male. + something else? |
-| $aa11 | ??? | |
+| $aa11 | Player 1 profession | 0=mage, 1=bard, 2=fighter, 3=druid, 4=tinker, 5=paladin, 6=ranger, 7=shepherd (8=guard, 9=merchant, a=bard, ...) |
 | $aa12 | ??? | |
 | $aa13 | Player 1 STR | in BCD |
 | $aa14 | Player 1 DEX | in BCD |
