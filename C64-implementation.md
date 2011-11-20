@@ -9,6 +9,7 @@
   * Hmm. It seems U4 uses upper half of the byte for "ascii encoding", which might be an Apple II quirk. Easy conversion might be toggling the 7th bit.
 * Texts in disk are in uppercase PETSCII/ASCII
 * Raster interrupt is not enabled. Does the game use busy loop?
+* Some number are stored in binary coded decimal, [BCD](http://en.wikipedia.org/wiki/Binary_coded_decimal#Application)
 
 ## Definitions
 * Char-cell is a 8x8 bitmap
