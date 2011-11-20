@@ -35,6 +35,14 @@
 | $a510 - $a511 | Temp variables | Used in block -> track/sector mapping |
 | $a512 | Sector number | Sector number in disk access ($a52f) |
 | $a513 | Track number | Track number in disk access ($a52f)  |
+| $aa00 | Player 1 name | Player stats, name |
+| $aa13 | Player 1 STR | in BCD |
+| $aa14 | Player 1 DEX | in BCD |
+| $aa15 | Player 1 INT | in BCD |
+| $aa16 | Player 1 MP | magic points in BCD |
+| $aa18 - $aa19 | Player 1 HP ? | in BCD |
+| $aa1a - $aa1b | Player 1 HM ? | in BCD |
+| $aa1c - $aa1d | Player 1 EX? | in BCD |
 | $ac00 | ??? | referenced in form of LDA $AC00,X |
 | $ac20 | ??? | referenced in form of LDA $AC20,X |
 | $ac40 | ??? | --"-- |
