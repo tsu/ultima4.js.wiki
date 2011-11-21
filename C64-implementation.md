@@ -3,10 +3,10 @@
 ## Notes
 * Uses hires bitmap mode, instead of character mode
 * Texts in memory are encoded in modified PETSCII (Apple II hack?)
-  * Upper case &quot;A&quot; c1, lower case &quot;a&quot; e1 
-  * &quot;YOU HEAR&quot; -&gt; d9 cf d5 a0  c8 c5 c1 d2
-  * &quot;Afterlife?...&quot; -&gt; c1 e6 f4 e5  f2 ec e9 e6  e5 bf ae ae  ae
-  * Hmm. It seems U4 uses upper half of the byte for &quot;ascii encoding&quot;, which might be an Apple II quirk. Easy conversion might be toggling the 7th bit.
+  * Upper case &amp;quot;A&amp;quot; c1, lower case &amp;quot;a&amp;quot; e1 
+  * &amp;quot;YOU HEAR&amp;quot; -&amp;gt; d9 cf d5 a0  c8 c5 c1 d2
+  * &amp;quot;Afterlife?...&amp;quot; -&amp;gt; c1 e6 f4 e5  f2 ec e9 e6  e5 bf ae ae  ae
+  * Hmm. It seems U4 uses upper half of the byte for &amp;quot;ascii encoding&amp;quot;, which might be an Apple II quirk. Easy conversion might be toggling the 7th bit.
 * Texts in disk are in uppercase PETSCII/ASCII
 * Raster interrupt is not enabled. Does the game use busy loop?
 * Some numbers are stored in binary coded decimal, [BCD](http://en.wikipedia.org/wiki/Binary_coded_decimal#Application)
@@ -32,7 +32,7 @@
 | $a002 - $a003 | pointer to map block buffer, eg. e900? |
 | $a004 - $a005 | block # to read? | mapped into $a512-$a513 as sector # and track # |
 | $a4e4 - $a507 | Sectors per track | Array: [1]=21, [18]=19, etc |
-| $a510 - $a511 | Temp variables | Used in block -&gt; track/sector mapping |
+| $a510 - $a511 | Temp variables | Used in block -&amp;gt; track/sector mapping |
 | $a512 | Sector number | Sector number in disk access ($a52f) |
 | $a513 | Track number | Track number in disk access ($a52f)  |
 | $aa00 - $aa0f | Player 1 name | Player 1 name, max 15 chars + $00 |
@@ -54,9 +54,9 @@
 | $ab13 - $ab14 | Party gold| in BCD |
 | $ac00 | ??? | referenced in form of LDA $AC00,X |
 | $ac20 | ??? | referenced in form of LDA $AC20,X |
-| $ac40 | ??? | --&quot;-- |
-| $ac60 | ??? | --&quot;-- |
-| $ae00 | tiles in viewport | 121 tiles (&lt; $80 (128)). Used in $0c72 while drawing tiles |
+| $ac40 | ??? | --&amp;quot;-- |
+| $ac60 | ??? | --&amp;quot;-- |
+| $ae00 | tiles in viewport | 121 tiles (&amp;lt; $80 (128)). Used in $0c72 while drawing tiles |
 | $ae80 | ??? | used in LDA $AC00; STA $AE80,Y; loop. Copy of data from $ae00? |
 | $af00 | input string buffer | |
 | $b000 | tile bitmaps | top two char-cells (256 tiles: 2*8*256 = 4096 = $1000) |
@@ -66,7 +66,7 @@
 | $e1b0 | tile bitmap colors | Referenced in form of LDA $E1B0,X |
 | $e400 - $e7ff | font | 8x8 bit characters. 1kb, 128 chars. Last 4 are the spinning cursor |
 | $e800 - $ebff | world map buffer | 1kb: 1024 tiles in 4 16x16 blocks: TL, TR, BL, BR |
-| $ec00 -&gt; | code | |
+| $ec00 -&amp;gt; | code | |
 | $ec82 - $ec83 | Timer value | for timer A , value 0x63e7 = 25575, which is 40.00 Hz (PAL) or 38.51 Hz (NTSC) |
 
 ## Subroutines (in world map mode)
@@ -83,14 +83,14 @@
 | $102A | $1040 | |
 | $1041 | $1052 | |
 | $1053 | $1061 | |
-| &lt;a name=&quot;code_1426&quot;/&gt;$1426 | $144e | |
+| &amp;lt;a name=&amp;quot;code_1426&amp;quot;/&amp;gt;$1426 | $144e | |
 | $143A | $144e | weird subroutine inside [$1426](#code_1426) sub, sharing the RTS!? |
 | $148B | $14a8 | |
 | $14A9 | $14cb | |
 | $14CC | $14d8 | |
 | $15f5 | $160d | |
-| $1572 | $1577 | Jump table with 5 &quot;LSR A&quot;. C: &gt;&gt; |
-| $1578 | $157d | Jump table with 5 &quot;ASL A&quot;. C: &lt;&lt; |
+| $1572 | $1577 | Jump table with 5 &amp;quot;LSR A&amp;quot;. C: &amp;gt;&amp;gt; |
+| $1578 | $157d | Jump table with 5 &amp;quot;ASL A&amp;quot;. C: &amp;lt;&amp;lt; |
 | $1865 | |
 | $a100 | $a125 | Some kind of init/setup routine, bunch of JMPs
 | [$A52F](code-a52f) | $a553 | **Read/write block** from track ($a513), sector ($a512) disk to ($0e) |
@@ -101,7 +101,7 @@
 | $A674 | $a68e | |
 | $A696 | $a69b | IRQ handler (as pointer value at $FFFE). Store BIT $FF69 into $7B |
 | $a6bb |  | NMI Handler |
-| $ec89 | $ecc3 | Seems important. Preserves registers. Handles timer interrupt ($dc0d bit #0). Ends with JMP($ecc2). No RTS |
+| $ec89 | $ecc3 | Seems important. Preserves registers. Handles timer interrupt ($dc0d bit #0). Ends with JMP($ecc2). No RTS. Called from timer and jump back to timer irq?|
 | $ecc4 | $ecd5 | |
 | $ee66 | $f04c | Huge one. Must be one of main routines... |
 
@@ -138,7 +138,7 @@
 | $0d | Lord British castle, left |
 | $0e | Lord British castle, center |
 | $0f | Lord British castle, right |
-| $1f | Player icon (shield &amp; sword) |
+| $1f | Player icon (shield &amp;amp; sword) |
 | $c7 | Skeleton |
 | $7e | not visible (black) |
 
@@ -157,8 +157,8 @@
 | **Block** | **Description** | **Notes** |
 |---|---|---|
 | $00 | ??? | Unused? |
-| $01 -&gt; | Dialog texts? | |
-| $101 -&gt; | Town maps? | |
+| $01 -&amp;gt; | Dialog texts? | |
+| $101 -&amp;gt; | Town maps? | |
 | | |
 
 ### Britannia (disk C)
@@ -166,7 +166,7 @@
 | **Block** | **Description** | **Notes** |
 |---|---|---|
 | $00 | ??? | Unused? |
-| $01 - $100 | World map | 16x16 matrix of map blocks (16x16 tiles). Order left-&gt;right, top-&gt;down. Map block 101 ($65) is the stariting location, with Lord British castle |
+| $01 - $100 | World map | 16x16 matrix of map blocks (16x16 tiles). Order left-&amp;gt;right, top-&amp;gt;down. Map block 101 ($65) is the stariting location, with Lord British castle |
 
 ### Dungeon (disk D)
 
@@ -176,4 +176,4 @@
 * Spinning cursor has 4 faces. One face stays for 8 ticks. 
 * Animated tiles and monsters animations advances after 8 ticks.
 * Cursor rotates in 32 ticks.
-* Game displays "Pass" (end round) after 32 cursor rotation.
+* Game displays &quot;Pass&quot; (end round) after 32 cursor rotation.
