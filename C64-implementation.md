@@ -32,7 +32,7 @@
 | $a002 - $a003 | pointer to map block buffer, eg. e900? |
 | $a004 - $a005 | block # to read? | mapped into $a512-$a513 as sector # and track # |
 | $a4e4 - $a507 | Sectors per track | Array: [1]=21, [18]=19, etc |
-| $a510 - $a511 | Temp variables | Used in block -&amp;amp;amp;amp;amp;gt; track/sector mapping |
+| $a510 - $a511 | Temp variables | Used in block -> track/sector mapping |
 | $a512 | Sector number | Sector number in disk access ($a52f) |
 | $a513 | Track number | Track number in disk access ($a52f)  |
 | $aa00 - $aa0f | Player 1 name | Player 1 name, max 15 chars + $00 |
@@ -56,7 +56,7 @@
 | $ac20 | ??? | referenced in form of LDA $AC20,X |
 | $ac40 | ??? | --&amp;amp;amp;amp;amp;quot;-- |
 | $ac60 | ??? | --&amp;amp;amp;amp;amp;quot;-- |
-| $ae00 | tiles in viewport | 121 tiles (&amp;amp;amp;amp;amp;lt; $80 (128)). Used in $0c72 while drawing tiles |
+| $ae00 | tiles in viewport | 121 tiles (< $80 (128)). Used in $0c72 while drawing tiles |
 | $ae80 | ??? | used in LDA $AC00; STA $AE80,Y; loop. Copy of data from $ae00? |
 | $af00 | input string buffer | |
 | $b000 | tile bitmaps | top two char-cells (256 tiles: 2*8*256 = 4096 = $1000) |
@@ -66,7 +66,7 @@
 | $e1b0 | tile bitmap colors | Referenced in form of LDA $E1B0,X |
 | $e400 - $e7ff | font | 8x8 bit characters. 1kb, 128 chars. Last 4 are the spinning cursor |
 | $e800 - $ebff | world map buffer | 1kb: 1024 tiles in 4 16x16 blocks: TL, TR, BL, BR |
-| $ec00 -&amp;amp;amp;amp;amp;gt; | code | |
+| $ec00 -> | code | |
 | $ec82 - $ec83 | Timer value | for timer A , value 0x63e7 = 25575, which is 40.00 Hz (PAL) or 38.51 Hz (NTSC) |
 
 ## Subroutines (in world map mode)
