@@ -91,9 +91,10 @@
 | $15f5 | $160d | |
 | $1572 | $1577 | Jump table with 5 "LSR A". C: >> |
 | $1578 | $157d | Jump table with 5 "ASL A". C: << |
-| $1865 | |
 | $157e | $15a0 | Read keyboard |
 | $15a1 | $15c3 | keyboard related? |
+| $160e | $16fc | Long and interesting one. |
+| $1865 | |
 | $a100 | $a125 | Some kind of init/setup routine, bunch of JMPs
 | [$A52F](code-a52f) | $a553 | **Read/write block** from track ($a513), sector ($a512) disk to ($0e) |
 | $A56D | $a594 | Guess: setup something before block read? |
