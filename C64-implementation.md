@@ -170,7 +170,7 @@
 | **Block** | **Description** | **Notes** |
 |---|---|---|
 | $00 | ??? | Unused? |
-| $01 - $100 | World map | 16x16 matrix of map blocks (16x16 tiles). Order left-&amp;amp;amp;amp;amp;gt;right, top-&amp;amp;amp;amp;amp;gt;down. Map block 101 ($65) is the stariting location, with Lord British castle |
+| $01 - $100 | World map | 16x16 matrix of map blocks (16x16 tiles). Order left->right, top->down. Map block 101 ($65) is the starting location, with Lord British castle |
 
 ### Dungeon (disk D)
 
@@ -180,4 +180,4 @@
 * Spinning cursor has 4 faces. One face stays for 8 ticks. 
 * Animated tiles and monsters animations advances after 8 ticks.
 * Cursor rotates in 32 ticks.
-* Game displays &amp;amp;amp;amp;quot;Pass&amp;amp;amp;amp;quot; (end round) after 32 cursor rotation.
+* Game displays "Pass" (end round) after 32 cursor rotations.
