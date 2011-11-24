@@ -39,7 +39,7 @@
 | $aa00 - $aa0f | Player 1 name | Player 1 name, max 15 chars + $00 |
 | $aa10 | Player 1 attr? | $7b=female, $5c=male. + something else? |
 | $aa11 | Player 1 profession | 0=mage, 1=bard, 2=fighter, 3=druid, 4=tinker, 5=paladin, 6=ranger, 7=shepherd (8=guard, 9=merchant, a=bard, ...) |
-| $aa12 | Player 1 status?| $c7=G, $d0=P |
+| $aa12 | Player 1 status?| $c4=D, $c7=G, $d0=P |
 | $aa13 | Player 1 STR | in BCD |
 | $aa14 | Player 1 DEX | in BCD |
 | $aa15 | Player 1 INT | in BCD |
@@ -55,8 +55,8 @@
 | $ab13 - $ab14 | Party gold| in BCD |
 | $ac00 | ??? | referenced in form of LDA $AC00,X |
 | $ac20 | ??? | referenced in form of LDA $AC20,X |
-| $ac40 | ??? | --&amp;amp;amp;amp;amp;quot;-- |
-| $ac60 | ??? | --&amp;amp;amp;amp;amp;quot;-- |
+| $ac40 | ??? | --"-- |
+| $ac60 | ??? | --"-- |
 | $ae00 | tiles in viewport | 121 tiles (< $80 (128)). Used in $0c72 while drawing tiles |
 | $ae80 | ??? | used in LDA $AC00; STA $AE80,Y; loop. Copy of data from $ae00? |
 | $af00 | input string buffer | |
@@ -142,7 +142,7 @@
 | $0d | Lord British castle, left |
 | $0e | Lord British castle, center |
 | $0f | Lord British castle, right |
-| $1f | Player icon (shield &amp;amp;amp;amp;amp;amp; sword) |
+| $1f | Player icon (shield & sword) |
 | $c7 | Skeleton |
 | $7e | not visible (black) |
 
@@ -161,8 +161,8 @@
 | **Block** | **Description** | **Notes** |
 |---|---|---|
 | $00 | ??? | Unused? |
-| $01 -&amp;amp;amp;amp;amp;gt; | Dialog texts? | |
-| $101 -&amp;amp;amp;amp;amp;gt; | Town maps? | |
+| $01 -> | Dialog texts? | |
+| $101 -> | Town maps? | |
 | | |
 
 ### Britannia (disk C)
