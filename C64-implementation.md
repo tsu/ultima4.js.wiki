@@ -24,7 +24,7 @@
 | $11 | Map Y | Player Y coordinate on map (world map, town) |
 | $18 | Copy of Map X | Copy of Map X while in town? |
 | $19 | Copy of Map Y | Copy of Map Y while in town? |
-| $1a | Map state? | 00=world map, 01=castle |
+| $1a | Current town | 00=world map, 01=LB castle, 06=Britain |
 | $48 | Current tile | Current tile code (at player location)? |
 | $49-$4c | Surrounding tiles | Tiles around player: North, South, East, West |
 | $4e | Cursor X | Console cursor x coordinate? |
