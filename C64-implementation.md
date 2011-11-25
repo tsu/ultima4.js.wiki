@@ -22,6 +22,9 @@
 |---|---|---|
 | $10 | Map X | Player X coordinate on map (world map, town) |
 | $11 | Map Y | Player Y coordinate on map (world map, town) |
+| $18 | Copy of Map X | Copy of Map X while in town? |
+| $19 | Copy of Map Y | Copy of Map Y while in town? |
+| $48 | Current tile | Current tile code (at player location)? |
 | $4e | Cursor X | Console cursor x coordinate? |
 | $0400 - $07ff | screen bitmap colors | one byte per 8x8 block, 4 bits for foreground and 4 bits for background color |
 | $0800  | Jump table | List of JMP $XXXX instructions. |
