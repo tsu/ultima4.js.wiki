@@ -26,7 +26,9 @@
 | $0400 | screen bitmap colors | one byte per 8x8 block, 4 bits for foreground and 4 bits for background color |
 | $0EAE | ??? | modified code variable in $0c72, lower byte (79) in LDY $AE79. Current tile number while drawing? |
 | $2000 - $3f40 | screen bitmap | 320x200 1 bit pixels, in 8x8 blocks (char-cells) |
-| $4000 -> | Code? |
+| $4000 -> | Code |
+| $519A | Town X | Table of 32 town X coordinates: town, dungeons, ruins |
+| $51BA | Town Y | Table of 32 town Y coordinates: town, dungeons, ruins |
 | $9f49 | ??? | RIFO LDA $9F49,Y. Data for subroutine, right after RTS? |
 | $A000 - | ??? | Guess: some core basic data, game state? |
 | $a000 | |
