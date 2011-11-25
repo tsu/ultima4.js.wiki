@@ -73,6 +73,7 @@
 ## Subroutines (in world map mode)
 | **Start** | **End** | **Description** |
 |---|---|---|
+| **$0821** | | Write text on console. String is after the JSR. RTS to next byte *after* string |
 | $0928 | $0939 | copy blocks in map buffer: to left? |
 | $093A | $094B | copy blocks in map buffer: to right? |
 | $094C | $095D | copy blocks in map buffer: to up? |
@@ -96,7 +97,7 @@
 | $15a1 | $15c3 | keyboard related? |
 | $160e | $16fc | Long and interesting one. |
 | $1865 | |
-| *$621e* | $62c5 | Called on every command. Evaluate commnd? |
+| **$621e** | $62c5 | Called on every command. Evaluate commnd? |
 | $a100 | $a125 | Some kind of init/setup routine, bunch of JMPs
 | [$A52F](code-a52f) | $a553 | **Read/write block** from track ($a513), sector ($a512) disk to ($0e) |
 | $A56D | $a594 | Guess: setup something before block read? |
