@@ -22,6 +22,7 @@
 |---|---|---|
 | $10 | Map X | Player X coordinate on map (world map, town) |
 | $11 | Map Y | Player Y coordinate on map (world map, town) |
+| $4e | Cursor X | Console cursor x coordinate? |
 | $0400 | screen bitmap colors | one byte per 8x8 block, 4 bits for foreground and 4 bits for background color |
 | $0EAE | ??? | modified code variable in $0c72, lower byte (79) in LDY $AE79. Current tile number while drawing? |
 | $2000 - $3f40 | screen bitmap | 320x200 1 bit pixels, in 8x8 blocks (char-cells) |
