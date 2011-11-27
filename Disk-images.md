@@ -14,7 +14,7 @@
 |---|---|---|
 | $00 | ??? | Unused? |
 | $01 -> | Dialog texts? | |
-| $101 -> | Town maps|  4 blocks per map (32x32 matrix) + 1 (padding?) block. Maps every 5 blocks. 257, 262,267, 272 etc. 17 maps in total |
+| $101 - $155 | Town maps|  4 blocks per map (32x32 matrix) + 1 (padding?) block. Maps every 5 blocks. 257, 262,267, 272 etc. 17 maps in total |
 | | |
 
 ### Britannia (disk C)
