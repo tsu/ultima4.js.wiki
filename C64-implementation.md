@@ -4,7 +4,7 @@
 * [Memory map](Memory map)
 * [Subroutines](Subroutines)
 * [Usage of kernal routines](Kernal usage)
-* [Tiles](Tiles)
+* [Map tiles](Map Tiles)
 
 ### Notes
 * Uses hires bitmap mode, instead of character mode
