@@ -1,6 +1,6 @@
 # C64 implementation of Ultima IV
 
-# Table of contents
+### Table of contents
 * [Memory map](Memory map)
 * [Subroutines](Subroutines)
 
