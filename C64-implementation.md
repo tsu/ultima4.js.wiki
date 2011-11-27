@@ -24,8 +24,7 @@
 * Viewport is 11x11 tiles, 121 in total
 * Map block is 16x16 tiles
 
-## On time
-
+### On time
 * Game runs on timer interrupt ($a696) @ 40hz. One tick.
 * Spinning cursor has 4 faces. One face stays for 8 ticks. 
 * Animated tiles and monsters animations advances after 8 ticks.
