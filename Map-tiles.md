@@ -1,4 +1,4 @@
-## Tiles
+## Map tiles
 [Tile graphics](MapTiles)
 
 | **Id** | **Description** |
