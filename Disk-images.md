@@ -9,7 +9,6 @@
 | | |
 
 ### Towne (disk B)
-
 | **Block** | **Description** | **Notes** |
 |---|---|---|
 | $00 | ??? | Unused? |
@@ -18,7 +17,6 @@
 | | |
 
 ### Britannia (disk C)
-
 | **Block** | **Description** | **Notes** |
 |---|---|---|
 | $00 | ??? | Unused? |
