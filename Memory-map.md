@@ -20,7 +20,7 @@
 | $4000 -> | Code |
 | $519A | Town X | Table of 32 town X coordinates: town, dungeons, ruins |
 | $51BA | Town Y | Table of 32 town Y coordinates: town, dungeons, ruins |
-| $8b00 - $8eff | Map buffer in town mode. one 32x32 matrix |
+| $8b00 - $8eff | Town map buffer | Map buffer in town mode. one 32x32 matrix |
 | $9f49 | ??? | RIFO LDA $9F49,Y. Data for subroutine, right after RTS? |
 | $A000 - | ??? | Guess: some core basic data, game state? |
 | $a000 | |
