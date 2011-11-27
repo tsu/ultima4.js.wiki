@@ -1,4 +1,6 @@
 ## Tiles
+[Tile graphics](MapTiles)
+
 | **Id** | **Description** |
 |---|---|
 | $00 | deep sea |
