@@ -1,7 +1,8 @@
 # C64 implementation of Ultima IV
 
-## [Memory map](Memory map)
-## [Subroutines](Subroutines)
+# Table of contents
+* [Memory map](Memory map)
+* [Subroutines](Subroutines)
 
 ## Notes
 * Uses hires bitmap mode, instead of character mode
