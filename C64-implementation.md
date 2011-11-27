@@ -6,6 +6,7 @@
 * [Usage of kernal routines](Kernal usage)
 * [Map tiles](Map tiles)
 * [Disk images](Disk images)
+* [Command keys and routines](CommandKeysRoutines)
 
 ### Notes
 * Uses hires bitmap mode, instead of character mode
