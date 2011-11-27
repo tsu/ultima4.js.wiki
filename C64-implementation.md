@@ -3,8 +3,9 @@
 ### Table of contents
 * [Memory map](Memory map)
 * [Subroutines](Subroutines)
+* [Usage of kernal routines](Kernal usage)
 
-## Notes
+### Notes
 * Uses hires bitmap mode, instead of character mode
 * Texts in memory are encoded in modified PETSCII (Apple II hack?)
   * Upper case "A" c1, lower case "a" e1 
@@ -15,27 +16,12 @@
 * Raster interrupt is not enabled. Does the game use busy loop?
 * Some numbers are stored in binary coded decimal, [BCD](http://en.wikipedia.org/wiki/Binary_coded_decimal#Application)
 
-## Definitions
+### Definitions
 * Char-cell is a 8x8 bitmap
 * Tile is a 2x2 matrix of char-cells
 * Viewport is 11x11 tiles, 121 in total
 * Map block is 16x16 tiles
 
-## Kernal routines called from (JSR)
-| **Name** | **Address** | **Called from** |
-|---|---|---|
-| CHKIN  | $FFC6 | a543 a631 |
-| CHKOUT | $FFC9 | a559 a56f a5bf |
-| CHRIN	 | $FFCF | a548 a634 a63e a644 |
-| CHROUT | $FFD2 | a560 a57b a5b0 a5cb |
-| CLOSE	 | $FFC3 | a66b a670 |
-| CLRCHN | $FFCC | a550 a566 a58e a5d2 a64b |
-| OPEN	 | $FFC0 | a5f4 a616 |
-| SETLFS | $FFBA | a5f1 a613 |
-| SETNAM | $FFBD | a5e5 a607 |
-| READST | $FFB7 | a5f7 a619 |
-| SETMSG | $FF90 | a467 |
-| [CHROUT](http://www.devili.iki.fi/Computers/Commodore/C64/Programmers_Reference/Chapter_5/page_278.html) | $FFD2 | a560 a57b a5b0 a5cb e10c f135 f5c9 f726 f759 |
 
 
 
