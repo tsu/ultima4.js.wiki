@@ -21,7 +21,7 @@
 | $519A | Town X | Table of 32 town X coordinates: town, dungeons, ruins |
 | $51BA | Town Y | Table of 32 town Y coordinates: town, dungeons, ruins |
 | $8b00 - $8eff | Town map buffer | Map buffer in town mode. one 32x32 matrix |
-| $8F00 - $8FFF | Town inhabitants data? | max 32 inhabitants? Coordinates, filetype, + other data?|
+| $8F00 - $8FFF | Town inhabitants data? | orig data? max 32 inhabitants? Coordinates, filetype, + other data?|
 | $9f49 | ??? | RIFO LDA $9F49,Y. Data for subroutine, right after RTS? |
 | $A000 - | ??? | Guess: some core basic data, game state? |
 | $a000 | |
@@ -49,6 +49,7 @@
 | $ab10 - $ab11 | Party food | in BCD |
 | $ab12 | Party food decimals | hundredths of food 99..00. Decrements by one every turn |
 | $ab13 - $ab14 | Party gold| in BCD |
+| $AC00 - $ACFF | Town inhabitants? | Working copy of data from $8F00? |
 | $ac00 | ??? | referenced in form of LDA $AC00,X |
 | $ac20 | ??? | referenced in form of LDA $AC20,X |
 | $ac40 | ??? | --"-- |
