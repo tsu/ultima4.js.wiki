@@ -49,7 +49,7 @@
 | $ab10 - $ab11 | Party food | in BCD |
 | $ab12 | Party food decimals | hundredths of food 99..00. Decrements by one every turn |
 | $ab13 - $ab14 | Party gold| in BCD |
-| $AC00 - $ACFF | Town inhabitants | Working data. Max 32 inhabitans, 8 bytes per inhabitant: tile, x, y, iniTile, iniX, iniY, attributes (bit0: isMoving, bit7: ?), talkType.|
+| $AC00 - $ACFF | Town inhabitants | Working data. Max 32 inhabitans, 8 bytes per inhabitant: tile, x, y, iniTile, iniX, iniY, attributes (bit0: isMoving, bit7: isMerchant), talkType.|
 | $ac00 | ??? | referenced in form of LDA $AC00,X |
 | $ac20 | ??? | referenced in form of LDA $AC20,X |
 | $ac40 | ??? | --"-- |
