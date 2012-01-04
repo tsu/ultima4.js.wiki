@@ -9,7 +9,7 @@
 | $1a | Current town | 00=world map, 01=LB castle, 06=Britain |
 | $1b | | |
 | $1c | Floor/level? | Castle floor? dungeon level? |
-| $1e | ? | Used by D)escnend (CMP #$18) |
+| $1e | Current player icon | Current tile used for rendering player location on viewport. Used by D)escend ($1f=Normal, $18=Balloon, etc) |
 | $48 | Current tile | Current tile code (at player location)? |
 | $49-$4c | Surrounding tiles | Tiles around player: North, South, East, West |
 | $4e | Cursor X | Console cursor x coordinate? |
